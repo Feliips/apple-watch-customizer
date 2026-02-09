@@ -1,0 +1,1 @@
+const imageViewer = cocument.querySelector("#visualizacao img")
